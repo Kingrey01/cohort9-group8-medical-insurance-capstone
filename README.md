@@ -11,18 +11,20 @@ In this capstone project, our group explores the medical insurance dataset to un
 - **Key Columns:** `age`, `sex`, `bmi`, `children`, `smoker`, `region`, and `charges` (target variable)
 
 ## Group Members (Cohort 9 — Group 8)
-Please replace your numbered line below with your full name in sequence and commit your change so your contribution shows on GitHub:
 1. Daniella Edeh (Group Leader)
-2. `[Group Member 2 — Edit with your name]`
-3. `[Group Member 3 — Edit with your name]`
-4. `[Group Member 4 — Edit with your name]`
-5. `[Group Member 5 — Edit with your name]`
-6. `[Group Member 6 — Edit with your name]`
-7. `[Group Member 7 — Edit with your name]`
-8. `[Group Member 8 — Edit with your name]`
-9. `[Group Member 9 — Edit with your name]`
-10. `[Group Member 10 — Edit with your name]`
-
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9.
+10.
+11.
+12.
+13.
+14.
 ## How to Run the Notebook
 1. Open `insurance_cost_prediction.ipynb` in **Google Colab** (recommended) or **Jupyter Notebook**.
 2. Make sure `insurance.csv` is available in your working directory (or uploaded to the Colab files panel if running in a fresh session).
