@@ -14,17 +14,18 @@ In this capstone project, our group explores the medical insurance dataset to un
 1. Daniella Edeh (Group Leader)
 2. Goodness Oluyomi
 3. Okoruwa Ehinomen Mary-Cynthia
-4. 
+4. Henshaw Daniel
 5. 
 6. 
 7. 
 8. 
-9.
+9. 
 10.
 11.
 12.
 13.
 14.
+15.
 ## How to Run the Notebook
 1. Open `insurance_cost_prediction.ipynb` in **Google Colab** (recommended) or **Jupyter Notebook**.
 2. Make sure `insurance.csv` is available in your working directory (or uploaded to the Colab files panel if running in a fresh session).
