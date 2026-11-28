@@ -15,7 +15,7 @@ In this capstone project, our group explores the medical insurance dataset to un
 2. Goodness Oluyomi
 3. Okoruwa Ehinomen Mary-Cynthia
 4. Henshaw Daniel
-5. 
+5. Muazu Suleiman Umar 
 6. 
 7. 
 8. 
