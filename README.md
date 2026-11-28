@@ -13,7 +13,7 @@ In this capstone project, our group explores the medical insurance dataset to un
 ## Group Members (Cohort 9 — Group 8)
 1. Daniella Edeh (Group Leader)
 2. Goodness Oluyomi
-3. 
+3. Okoruwa Ehinomen Mary-Cynthia
 4. 
 5. 
 6. 
