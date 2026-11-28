@@ -17,7 +17,7 @@ In this capstone project, our group explores the medical insurance dataset to un
 4. Henshaw Daniel
 5. Muazu Suleiman Umar 
 6. Gideon Ayokunle Akinropo
-
+7. Friday Benedict 
 ## How to Run the Notebook
 1. Open `insurance_cost_prediction.ipynb` in **Google Colab** (recommended) or **Jupyter Notebook**.
 2. Make sure `insurance.csv` is available in your working directory (or uploaded to the Colab files panel if running in a fresh session).
